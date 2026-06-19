@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="input">
+     <input type="text" id="calculator-screen" readonly placeholder="0">
+    <title>My Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <form name="calculator">
+        <input type="text" name="display" id="display" disabled>
+        <h1>Calculator</h1>
+        <form name="calculator">
+            <div class="button" id="button-container">
+              <section class="number-buttons">
+                  <button type="button" class="button" onclick="inputNumber('0')">0</button>
+                  <button type="button" class="button" onclick="inputNumber('1')">1</button>
+                  <button type="button" class="button" onclick="inputNumber('2')">2</button>
+                  <button type="button" class="button" onclick="inputNumber('3')">3</button>
+                  <button type="button" class="button" onclick="inputNumber('4')">4</button>
+                  <button type="button" class="button" onclick="inputNumber('5')">5</button>
+                  <button type="button" class="button" onclick="inputNumber('6')">6</button>
+                  <button type="button" class="button" onclick="inputNumber('7')">7</button>
+                  <button type="button" class="button" onclick="inputNumber('8')">8</button>
+                  <button type="button" class="button" onclick="inputNumber('9')">9</button>
+              </section>
+              <section class="operator-buttons">
+                <button type="button" class="button" onclick="inputOperator('/')">/</button>
+                <button type="button" class="button" onclick="inputOperator('*')">*</button>
+                <button type="button" class="button" onclick="inputOperator('-')">-</button>
+                <button type="button" class="button" onclick="inputOperator('+')">+</button>
+                <button type ="button" class="button" onclick="inputDecimal()">.</button>
+                <button type="button" class="button" onclick="calculate()">=</button>
+                <button type="button" class="button" onclick="clearDisplay()">c</button>
+              </section>
+            </div>
+        </form>
+        <script src="script.js"></script>
+     </body>
+</html>
