@@ -1,8 +1,7 @@
-const container = document.getElementById("button-container"); 
+const numberButtons = document.getElementById("button-function"); 
 const screen = document.getElementById("calculator-screen"); 
 
-container.onclick = (event) => { 
-
+numberButtons.onclick = (event) => { 
   event.preventDefault(); 
 
   if (event.target.tagName === 'BUTTON') { 
@@ -25,8 +24,4 @@ container.onclick = (event) => {
       screen.value += buttonValue; 
     } 
   } 
-}
-function clearDisplay() {
-  const screen = document.getElementById("calculator-screen");
-  screen.value = ""; 
 };
